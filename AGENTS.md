@@ -14,17 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__menu` `.nav__sheet` `.nav__close`
-  - `section-script:passed`: `.passed__reel` `.passed__track`
-  - `section-script:prices`: `.prices__card` `.prices__hours` `.prices__cells`
-  - `section-script:contact`: `.contact__form` `.contact__status` `data-sent` `data-missing`
-  - `scene-script:unpack`: `.included__main` `.included__unit`
-  - `scene-script:coverage`: `.areas__cell`
-  - `scene-script:plain`: `.method__row` `.method__jargon` `.method__plain` `.method__term`
-  - `scene-script:hours`: `.prices__card` `.prices__cell`
-  - `scene-script:footer-cells`: `.footer__cell`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Nervous?` is 8, `Good.` is 5, `Let’s go.` is 9, `merge.` is 6.
 - The three big words in the nervous panels and the footer wordmark each have style="--len:N" equal to their character count; CSS sizes the type from it, so update N when you change the words.
 - Each price card's data value (10, 20, 30 hours) is what section-script:prices reads to draw the squares; change the number there as well as in the visible text.
@@ -42,7 +32,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - "Choose First ten", "Choose Test ready" and "Choose the intensive" buttons on the three package cards: now #contact; owner's target: a checkout or booking link for each package, or keep #contact.
 - Phone links in the nav, the phone menu and the contact card: now tel: with a placeholder number; owner's target: your real number in tel: form.
 - Booking form in the contact section: now action="#": nothing is sent, the script only shows a thank-you line; owner's target: a form service address (Formspree, Netlify Forms) or a link to your booking system.
-- The form in `#contact` (fields `name`, `phone`, `postcode`, `gearbox`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `phone`, `postcode`, `gearbox`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name merge (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (17, Unsplash: included 1, fleet 4, instructors 4, passed 8): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
