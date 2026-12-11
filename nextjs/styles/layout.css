@@ -1,0 +1,10 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+  .page-main, .page-foot { margin-inline: var(--space-1); }
+  @media (min-width: 1024px) {
+    .page-main, .page-foot { margin-left: calc(8.75rem + 2 * var(--space-1)); margin-right: var(--space-1); }
+  }
+  .page-main > section { margin-top: var(--space-1); }
+  .skip-link { position: fixed; z-index: 70; left: var(--space-1); top: var(--space-1); transform: translateY(-200%); }
+  .skip-link:focus-visible { transform: none; }
+}

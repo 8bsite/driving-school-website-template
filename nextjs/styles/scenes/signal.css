@@ -1,0 +1,24 @@
+/* scene:signal: from the HTML version's <style data-8b-part="scene:signal"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] #nervous .nervous__track { height: 330svh; }
+    [data-8b-live] #nervous .nervous__stage { display: block; position: sticky; top: var(--space-1); height: calc(100svh - 2 * var(--space-1)); }
+    @media (max-width: 1023px) {
+      [data-8b-live] #nervous .nervous__stage { top: calc(4.5rem + var(--space-1)); height: calc(100svh - 4.5rem - 2 * var(--space-1)); }
+    }
+    [data-8b-live] #nervous .nervous__panel { position: absolute; inset: 0; min-height: 0; padding-bottom: calc(var(--space-2) + 16vmin); }
+  }
+}
+@layer template.scenes {
+[data-8b-live] #nervous .nervous__track { view-timeline: --nervous-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #nervous .nervous__panel--amber { animation-timeline: --nervous-t1; animation-name: nervous-amber-clip; animation-range: cover 100vh cover calc(37.234% + 25.5319vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #nervous .nervous__panel--amber > .nervous__word { animation-name: nervous-p-nervous-word-translate, nervous-p-nervous-word-opacity; animation-timeline: --nervous-t1; animation-range: cover calc(21.2766% + 57.4468vh) cover calc(37.234% + 25.5319vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #nervous .nervous__panel--amber > .nervous__foot { animation-name: nervous-p-nervous-word-translate, nervous-p-nervous-word-opacity; animation-timeline: --nervous-t1; animation-range: cover calc(26.5957% + 46.8085vh) cover calc(42.5532% + 14.8936vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #nervous .nervous__panel--green { animation-timeline: --nervous-t1; animation-name: nervous-green-clip; animation-range: cover calc(44.6809% + 10.6383vh) cover calc(86.1702% - 72.3404vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #nervous .nervous__panel--green > .nervous__word { animation-name: nervous-p-nervous-word-translate, nervous-p-nervous-word-opacity; animation-timeline: --nervous-t1; animation-range: cover calc(70.2128% - 40.4255vh) cover calc(86.1702% - 72.3404vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #nervous .nervous__panel--green > .nervous__foot { animation-name: nervous-p-nervous-word-translate, nervous-p-nervous-word-opacity; animation-timeline: --nervous-t1; animation-range: cover calc(75.5319% - 51.0638vh) cover calc(91.4894% - 82.9787vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes nervous-p-nervous-word-translate { 0% { translate: 0px 10vh; } 0.002% { translate: 0px 9.98vh; } 100% { translate: 0px 0px; } }
+@keyframes nervous-p-nervous-word-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes nervous-amber-clip { 0% { clip-path: inset(calc(100% - 16vmin) 0px 0px calc(100% - 16vmin) round var(--radius-1)); } 17.1429% { clip-path: inset(calc(100% - 16vmin) 0px 0px calc(100% - 16vmin) round var(--radius-1)); animation-timing-function: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); } 97.1429%, 99.998% { clip-path: inset(0px round var(--radius-1)); } 100% { clip-path: none; } }
+@keyframes nervous-green-clip { 0% { clip-path: inset(100% 0px 0px 100% round var(--radius-1)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 15.3846% { clip-path: inset(calc(100% - 16vmin) 0px 0px calc(100% - 16vmin) round var(--radius-1)); } 25.641% { clip-path: inset(calc(100% - 16vmin) 0px 0px calc(100% - 16vmin) round var(--radius-1)); animation-timing-function: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); } 97.4359%, 99.998% { clip-path: inset(0px round var(--radius-1)); } 100% { clip-path: none; } }
+}

@@ -1,0 +1,15 @@
+/* section:prices: from the HTML version's <style data-8b-part="section:prices"> block */
+@layer template.sections {
+  #prices .prices__head { display: grid; gap: 1rem; justify-items: start; padding: clamp(2rem, 5vw, 4.5rem) clamp(.25rem, 1.4vw, 1.25rem) clamp(1.2rem, 3vw, 2.4rem); }
+  #prices .prices__head .m-text { max-width: 36rem; color: var(--color-11); }
+  #prices .prices__list { list-style: none; display: grid; gap: var(--space-1); }
+  #prices .prices__card { display: grid; grid-template-rows: auto auto auto auto 1fr auto; gap: 1rem; justify-items: start; }
+  #prices .prices__card:nth-child(3n + 1) { background-color: var(--color-4); }
+  #prices .prices__card:nth-child(3n + 2) { background-color: var(--color-8); }
+  #prices .prices__card:nth-child(3n + 3) { background-color: var(--color-9); }
+  #prices .prices__price { margin-top: .4rem; }
+  #prices .prices__cells { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; width: 100%; max-width: 22rem; }
+  #prices .prices__cell { aspect-ratio: 1; border: 1.5px solid var(--color-2); background-color: var(--color-2); }
+  #prices .prices__note { color: var(--color-2); }
+  @media (min-width: 900px) { #prices .prices__list { grid-template-columns: repeat(3, 1fr); } }
+}

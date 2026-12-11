@@ -1,0 +1,77 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+  .m-text { font-family: var(--font-2); font-size: 1.0625rem; font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; font-style: normal; }
+  .m-text-2 { font-family: var(--font-1); font-size: clamp(2.6rem, 6.2vw, 5.6rem); font-weight: 800; font-stretch: 115%; line-height: .96; letter-spacing: -.02em; word-spacing: .06em; text-transform: none; font-style: normal; }
+  .m-text-3 { font-family: var(--font-1); font-size: clamp(2rem, 4.1vw, 3.5rem); font-weight: 800; font-stretch: 115%; line-height: 1; letter-spacing: -.015em; word-spacing: .06em; text-transform: none; font-style: normal; }
+  .m-text-4 { font-family: var(--font-1); font-size: clamp(1.3rem, 1.9vw, 1.7rem); font-weight: 800; font-stretch: 115%; line-height: 1.05; letter-spacing: -.01em; word-spacing: .05em; text-transform: none; font-style: normal; }
+  .m-text-5 { font-family: var(--font-2); font-size: .875rem; font-weight: 600; line-height: 1.3; letter-spacing: .01em; text-transform: none; font-style: normal; }
+  .m-text-6 { font-family: var(--font-2); font-size: clamp(1.1rem, 1.45vw, 1.35rem); font-weight: 500; line-height: 1.35; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+  .m-btn, .m-btn-2, .m-btn-3 {
+    position: relative; isolation: isolate; overflow: hidden;
+    display: inline-flex; align-items: center; justify-content: center; gap: .55em;
+    min-height: 3.1rem; padding: .8em 1.45em; border-radius: var(--radius-2);
+    font-family: var(--font-2); font-size: 1rem; font-weight: 600; line-height: 1.1; letter-spacing: 0; text-transform: none; font-style: normal;
+    text-decoration: none; cursor: pointer; border: 0;
+    transition: color .35s ease;
+  }
+  .m-btn { background-color: var(--color-2); color: var(--color-3); }
+  .m-btn::before, .m-btn-2::before, .m-btn-3::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+    transform: translateX(-101%); transition: transform .45s cubic-bezier(.65, 0, .35, 1);
+  }
+  .m-btn::before { background-color: var(--color-4); }
+  .m-btn__icon { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; }
+  .m-btn-2 { background-color: transparent; color: inherit; border: 2px solid currentColor; }
+  .m-btn-2::before { background-color: var(--color-4); }
+  .m-btn-3 { background-color: var(--color-9); color: var(--color-2); }
+  .m-btn-3::before { background-color: var(--color-3); }
+  @media (hover: hover) {
+    .m-btn:hover, .m-btn-2:hover, .m-btn-3:hover { color: var(--color-2); }
+    .m-btn:hover::before, .m-btn-2:hover::before, .m-btn-3:hover::before { transform: translateX(0); }
+  }
+
+  .m-link {
+    color: inherit; text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat;
+    background-size: 100% 2px; background-position: 100% 100%; padding-bottom: 2px;
+  }
+  @keyframes m-link-lane {
+    0% { background-size: 100% 2px; background-position: 100% 100%; }
+    45% { background-size: 0% 2px; background-position: 100% 100%; }
+    46% { background-size: 0% 2px; background-position: 0% 100%; }
+    100% { background-size: 100% 2px; background-position: 0% 100%; }
+  }
+  @media (hover: hover) { .m-link:hover { animation: m-link-lane .6s cubic-bezier(.65, 0, .35, 1) both; } }
+
+  .m-icon-btn {
+    display: inline-grid; place-items: center; width: 3.1rem; height: 3.1rem; flex: none;
+    border: 0; border-radius: var(--radius-3); background-color: var(--color-2); color: var(--color-3);
+    cursor: pointer; transition: background-color .3s ease, color .3s ease;
+  }
+  .m-icon-btn__icon { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+  @keyframes m-icon-hop { 0% { transform: translate(0, 0); } 45% { transform: translate(60%, -60%); } 46% { transform: translate(-60%, 60%); } 100% { transform: translate(0, 0); } }
+  @media (hover: hover) {
+    .m-icon-btn:hover { background-color: var(--color-4); color: var(--color-2); }
+    .m-icon-btn:hover .m-icon-btn__icon { animation: m-icon-hop .5s cubic-bezier(.65, 0, .35, 1); }
+  }
+
+  .m-badge {
+    display: inline-flex; align-items: center; gap: .45em; width: max-content; max-width: 100%;
+    padding: .32em .9em; border-radius: var(--radius-2); border: 1.5px solid currentColor;
+    font-family: var(--font-2); font-size: .875rem; font-weight: 500; line-height: 1.2; letter-spacing: 0; text-transform: none; font-style: normal;
+  }
+
+  .m-surface { border-radius: var(--radius-1); padding: var(--space-2); background-color: var(--color-3); color: var(--color-2); }
+  .m-surface-2 { border-radius: var(--radius-1); padding: var(--space-2); background-color: transparent; color: var(--color-2); border: 1.5px solid var(--color-2); }
+  .m-surface-3 { border-radius: var(--radius-1); padding: var(--space-2); background-color: var(--color-2); color: var(--color-3); }
+
+  .m-field { display: grid; gap: .4rem; }
+  .m-field__label { font-family: var(--font-2); font-size: .875rem; font-weight: 600; line-height: 1.3; letter-spacing: .01em; text-transform: none; font-style: normal; }
+  .m-field__control {
+    width: 100%; min-height: 3.1rem; padding: .75rem 1rem; border: 0; border-radius: var(--radius-3);
+    background-color: var(--color-3); color: var(--color-2); font-family: var(--font-2); font-size: 1rem; line-height: 1.3;
+  }
+  textarea.m-field__control { min-height: 7rem; resize: vertical; }
+  .m-field__control:focus-visible { outline-color: var(--color-4); box-shadow: none; }
+}

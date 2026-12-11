@@ -1,0 +1,17 @@
+/* section:nervous: from the HTML version's <style data-8b-part="section:nervous"> block */
+@layer template.sections {
+  #nervous .nervous__stage { display: grid; gap: var(--space-1); }
+  #nervous .nervous__panel {
+    display: grid; align-content: space-between; gap: 2rem; min-height: min(80svh, 46rem);
+    border-radius: var(--radius-1); padding: var(--space-2); color: var(--color-2);
+  }
+  #nervous .nervous__panel--red { background-color: var(--color-6); }
+  #nervous .nervous__panel--amber { background-color: var(--color-4); }
+  #nervous .nervous__panel--green { background-color: var(--color-7); }
+  #nervous .nervous__word { font-size: min(12rem, calc((100vw - 3rem - 2 * var(--space-2)) / (var(--len) * .74))); line-height: .9; }
+  #nervous .nervous__foot { display: grid; gap: 1.4rem; justify-items: start; max-width: 36rem; }
+  @media (min-width: 1024px) {
+    #nervous .nervous__word { font-size: min(13rem, calc((100vw - 8.75rem - 3 * var(--space-1) - 2 * var(--space-2)) / (var(--len) * .74))); }
+    #nervous .nervous__foot { justify-self: end; }
+  }
+}

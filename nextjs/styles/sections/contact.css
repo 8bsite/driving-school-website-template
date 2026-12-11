@@ -1,0 +1,19 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+  #contact .contact__grid { display: grid; gap: var(--space-1); }
+  #contact .contact__book { display: grid; gap: 1.2rem; align-content: start; }
+  #contact .contact__book > .m-text { max-width: 34rem; }
+  #contact .contact__book :focus-visible { outline-color: var(--color-3); }
+  #contact .contact__form { display: grid; gap: 1rem; margin-top: .8rem; }
+  #contact .contact__send { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+  #contact .contact__status { color: var(--color-4); }
+  #contact .contact__info { background-color: var(--color-7); display: grid; align-content: space-between; gap: 2rem; }
+  #contact .contact__list { display: grid; gap: 1.1rem; }
+  #contact .contact__list div { display: grid; gap: .2rem; padding-top: .8rem; border-top: 1.5px solid var(--color-2); }
+  #contact .contact__list dd { margin: 0; }
+  @media (min-width: 760px) {
+    #contact .contact__form { grid-template-columns: 1fr 1fr; }
+    #contact .contact__wide { grid-column: 1 / -1; }
+  }
+  @media (min-width: 1024px) { #contact .contact__grid { grid-template-columns: 1.6fr 1fr; } }
+}

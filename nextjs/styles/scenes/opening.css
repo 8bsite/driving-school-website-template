@@ -1,0 +1,9 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+@keyframes opening-intro-rise { from { transform: translateY(28px); opacity: 0; } }
+@keyframes opening-lane-arrive { from { transform: translateX(var(--opening-from)); } }
+[data-8b-live] #opening .opening__intro > * { animation: opening-intro-rise .9s cubic-bezier(.22, 1, .36, 1) backwards; }
+[data-8b-live] #opening .opening__intro > :nth-child(2) { animation-delay: .12s; }
+[data-8b-live] #opening .opening__lane { --opening-from: -46%; animation: opening-lane-arrive .95s cubic-bezier(.22, 1, .36, 1) backwards; animation-delay: calc(.18s + var(--i, 0) * .08s); }
+[data-8b-live] #opening .opening__lane:nth-child(even) { --opening-from: 52%; }
+}

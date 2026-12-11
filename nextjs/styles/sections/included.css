@@ -1,0 +1,35 @@
+/* section:included: from the HTML version's <style data-8b-part="section:included"> block */
+@layer template.sections {
+  #included .included__grid {
+    position: relative; display: grid; gap: var(--space-1);
+    grid-template-columns: 1fr; grid-template-areas: "main" "amber" "lilac" "photo" "hours";
+  }
+  #included .included__main {
+    grid-area: main; position: relative; z-index: 2; background-color: var(--color-5);
+    display: grid; align-content: space-between; gap: 3rem; min-height: 30rem;
+  }
+  #included .included__main-copy { display: grid; gap: 1rem; max-width: 34rem; }
+  #included .included__unit { position: relative; z-index: 1; display: grid; align-content: start; gap: .5rem; }
+  #included .included__unit--amber { grid-area: amber; background-color: var(--color-4); }
+  #included .included__unit--lilac { grid-area: lilac; background-color: var(--color-10); }
+  #included .included__hours { grid-area: hours; background-color: var(--color-7); }
+  #included .included__photo { grid-area: photo; display: block; overflow: hidden; border-radius: var(--radius-1); min-height: 22rem; background-color: var(--color-2); }
+  #included .included__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+  #included .included__list { list-style: none; margin-top: 1.2rem; display: grid; align-content: start; }
+  #included .included__list li { padding: .6rem 0; border-bottom: 1.5px solid var(--color-2); }
+  #included .included__list li:first-child { border-top: 1.5px solid var(--color-2); }
+  @media (min-width: 760px) {
+    #included .included__grid { grid-template-columns: 1fr 1fr; grid-template-areas: "main main" "amber lilac" "photo photo" "hours hours"; }
+    #included .included__photo { min-height: 26rem; }
+  }
+  @media (min-width: 1024px) {
+    #included .included__grid {
+      grid-template-columns: 1.25fr 1fr 1fr; grid-template-areas: "main amber photo" "main lilac photo" "hours hours hours";
+    }
+    #included .included__main { min-height: 36rem; }
+    #included .included__hours { grid-template-columns: minmax(12rem, 1fr) 3fr; align-items: center; column-gap: var(--space-2); }
+    #included .included__list--row { grid-template-columns: repeat(3, 1fr); column-gap: var(--space-2); margin-top: 0; }
+    #included .included__list--row li:first-child { border-top: 0; }
+    #included .included__list--row li { border-bottom: 0; border-left: 1.5px solid var(--color-2); padding: .2rem 0 .2rem 1rem; }
+  }
+}

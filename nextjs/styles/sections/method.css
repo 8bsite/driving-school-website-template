@@ -1,0 +1,23 @@
+/* section:method: from the HTML version's <style data-8b-part="section:method"> block */
+@layer template.sections {
+  #method .method__head { display: grid; gap: 1rem; justify-items: start; padding: clamp(2rem, 5vw, 4.5rem) clamp(.25rem, 1.4vw, 1.25rem) clamp(1.2rem, 3vw, 2.4rem); }
+  #method .method__head .m-text { max-width: 34rem; color: var(--color-11); }
+  #method .method__table { display: grid; gap: calc(var(--space-1) * .6); }
+  #method .method__row { display: grid; gap: calc(var(--space-1) * .6); }
+  #method .method__jargon, #method .method__plain { margin: 0; border-radius: var(--radius-1); padding: 1.2rem 1.5rem; min-height: 5.6rem; display: flex; align-items: center; }
+  #method .method__jargon { position: relative; z-index: 2; background-color: var(--color-3); color: var(--color-11); }
+  #method .method__term { position: relative; display: inline-block; }
+  #method .method__label { display: inline; }
+  #method .method__strike { position: absolute; left: -.2em; right: -.2em; top: 52%; height: .14em; background-color: var(--color-6); transform-origin: 0 50%; }
+  #method .method__plain { overflow: hidden; }
+  #method .method__row:nth-child(5n + 1) .method__plain { background-color: var(--color-8); }
+  #method .method__row:nth-child(5n + 2) .method__plain { background-color: var(--color-4); }
+  #method .method__row:nth-child(5n + 3) .method__plain { background-color: var(--color-7); }
+  #method .method__row:nth-child(5n + 4) .method__plain { background-color: var(--color-10); }
+  #method .method__row:nth-child(5n + 5) .method__plain { background-color: var(--color-5); }
+  #method .method__words { display: block; }
+  @media (min-width: 760px) {
+    #method .method__row { grid-template-columns: 1fr 1.35fr; }
+    #method .method__jargon, #method .method__plain { min-height: 7rem; padding-inline: 2rem; }
+  }
+}

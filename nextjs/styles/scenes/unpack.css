@@ -1,0 +1,20 @@
+/* scene:unpack: from the HTML version's <style data-8b-part="scene:unpack"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] #included { view-timeline: --included-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #included .included__unit { animation-timeline: --included-t1; animation-timing-function: var(--ease-power3-out), cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; transform: none; }
+@keyframes included-unit-move { 0% { translate: var(--included-dx, 0px) var(--included-dy, 0px); } 100% { translate: 0px 0px; } }
+@keyframes included-unit-scale { 0% { scale: var(--included-scale, 1); } 100% { scale: 1; } }
+@media (min-width: 760px) {
+  [data-8b-live] #included .included__unit--amber { animation-name: included-unit-move, included-unit-scale; animation-range: cover 15vh cover calc(31.25% - 0.625vh); }
+  [data-8b-live] #included .included__unit--lilac { animation-name: included-unit-move, included-unit-scale; animation-range: cover calc(6.25% + 11.875vh) cover calc(37.5% - 3.75vh); }
+  [data-8b-live] #included .included__photo { animation-name: included-unit-move, included-unit-scale; animation-range: cover calc(12.5% + 8.75vh) cover calc(43.75% - 6.875vh); }
+  [data-8b-live] #included .included__hours { animation-name: included-unit-move, included-unit-scale; animation-range: cover calc(18.75% + 5.625vh) cover calc(50% - 10vh); }
+}
+@media (max-width: 759px) {
+  [data-8b-live] #included .included__unit--amber { animation-name: included-unit-move, included-unit-scale; animation-range: cover 15vh cover calc(62.5% - 56.875vh); }
+  [data-8b-live] #included .included__unit--lilac { animation-name: included-unit-move, included-unit-scale; animation-range: cover calc(12.5% + 0.625vh) cover calc(75% - 71.25vh); }
+  [data-8b-live] #included .included__photo { animation-name: included-unit-move, included-unit-scale; animation-range: cover calc(25% - 13.75vh) cover calc(87.5% - 85.625vh); }
+  [data-8b-live] #included .included__hours { animation-name: included-unit-move, included-unit-scale; animation-range: cover calc(37.5% - 28.125vh) cover calc(100% - 100vh); }
+}
+}

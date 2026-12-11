@@ -1,0 +1,6 @@
+/* scene:coverage: from the HTML version's <style data-8b-part="scene:coverage"> block */
+@layer template.scenes {
+[data-8b-live] #areas .areas__board { view-timeline: --areas-board block; view-timeline-inset: 0; }
+@keyframes areas-cell-fill { 0% { background-color: var(--color-3); } }
+[data-8b-live] #areas .areas__cell:not(.areas__cell--centre) { animation-name: areas-cell-fill; animation-timeline: --areas-board; animation-range: cover calc(20vh + var(--areas-from, 0) * (100% - 90vh)) cover calc(20vh + var(--areas-to, 1) * (100% - 90vh)); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); animation-fill-mode: both; }
+}

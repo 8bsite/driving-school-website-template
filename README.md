@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my driving school: name, city, lesson stages and typical hours, what the price covers, cars and gearboxes, instructors and languages, pick-up districts and test centres, packages and prices, office hours, how people book>. Replace prices, instructors, districts, pass figures and quotes first. Motion is CSS scroll-driven animation plus the inline kit: keep the gate script, the data-8b attributes, the classes AGENTS.md lists and each --len; add no library. Never invent prices, approvals, pass rates, reviews or contacts; ask me.
 ```
 
-Replace the school facts: prices and package hours, instructor names, languages and free slots, the 24 district names, the three test centres, pass figures and learner quotes. The demo is British, which makes it one of the driving school website templates UK schools can start from, but DVSA, pounds and the test centres are demo content to replace. As a driving school website template for Claude Code, Cursor or Codex, it suits vibe coding if the agent keeps the data-8b attributes; [the Codex CLI](https://8b.com/templates/for-codex/) reads AGENTS.md by itself.
+Replace the school facts: prices and package hours, instructor names, languages and free slots, the 24 district names, the three test centres, pass figures and learner quotes. The demo is British, which makes it one of the driving school website templates UK schools can start from, but DVSA, pounds and the test centres are demo content to replace. As a driving school website template for Claude Code, Cursor or Codex, it suits vibe coding if the agent keeps the data-8b attributes; the Codex CLI reads AGENTS.md by itself, as the guide to [ChatGPT Codex website design](https://8b.com/templates/for-codex/) explains.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=driving-school-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -81,6 +81,15 @@ Choose this when the business sells hours of tuition, has a few named people and
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, form, email) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/driving-school-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

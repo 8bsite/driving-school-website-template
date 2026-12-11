@@ -1,0 +1,37 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+  #footer { margin-top: var(--space-1); padding-bottom: var(--space-1); }
+  #footer .footer__field {
+    position: relative; overflow: hidden; aspect-ratio: 2.4 / 1; min-height: 18rem;
+    border-radius: var(--radius-1); border: 1.5px solid var(--color-2);
+    background-image:
+      linear-gradient(to right, var(--color-2) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, var(--color-2) 1.5px, transparent 1.5px);
+    background-size: calc(100% / 16) calc(100% / 6.6);
+  }
+  #footer .footer__cell {
+    position: absolute; width: calc(100% / 16); aspect-ratio: 1; left: calc(var(--footer-x) * 100% / 16); top: calc(var(--footer-y) * 100% / 6.6);
+    max-height: calc(100% / 6.6);
+  }
+  #footer .footer__cell:nth-child(6n + 1) { background-color: var(--color-6); }
+  #footer .footer__cell:nth-child(6n + 2) { background-color: var(--color-4); }
+  #footer .footer__cell:nth-child(6n + 3) { background-color: var(--color-7); }
+  #footer .footer__cell:nth-child(6n + 4) { background-color: var(--color-8); }
+  #footer .footer__cell:nth-child(6n + 5) { background-color: var(--color-9); }
+  #footer .footer__cell:nth-child(6n + 6) { background-color: var(--color-5); }
+  #footer .footer__word {
+    position: absolute; left: 3%; right: 3%; bottom: 4%;
+    font-family: var(--font-1); font-weight: 800; font-stretch: 115%; letter-spacing: -.06em; line-height: .78;
+    font-size: min(22vw, calc((100vw - 14rem) / (var(--len) * .66)));
+  }
+  #footer .footer__bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; padding: 1.2rem .4rem 0; }
+  #footer .footer__legal { display: grid; gap: .2rem; color: var(--color-11); }
+  #footer .footer__links { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; list-style: none; }
+  @media (max-width: 1023px) {
+    #footer .footer__word { font-size: calc((100vw - 3rem) / (var(--len) * .66)); }
+  }
+  @media (max-width: 759px) {
+    #footer .footer__field { aspect-ratio: 1 / 1.05; background-size: calc(100% / 8) calc(100% / 8.4); }
+    #footer .footer__cell { width: calc(100% / 8); left: calc(var(--footer-x-phone) * 100% / 8); top: calc(var(--footer-y-phone) * 100% / 8.4); max-height: calc(100% / 8.4); }
+  }
+}

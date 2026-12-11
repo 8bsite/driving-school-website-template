@@ -1,0 +1,12 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] [data-8b-motion~="cell"] { animation-name: motion-cell-clippath; animation-duration: 1s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="cell"].is-in { animation-play-state: running; }
+@keyframes motion-cell-clippath { 0% { clip-path: inset(0% 78% 78% 0% round var(--radius-1)); } 99.998% { clip-path: inset(0% round var(--radius-1)); } 100% { clip-path: none; } }
+@keyframes motion-lanes-clip { 0%, 100% { overflow-x: clip; } }
+@keyframes motion-lanes-line { from { translate: var(--motion-lanes-from) 0; opacity: 0; } }
+[data-8b-live] [data-8b-motion~="lanes"] { animation: motion-lanes-clip calc(.85s + (var(--n, 1) - 1) * .18s) linear backwards paused; }
+[data-8b-live] [data-8b-motion~="lanes"] > .line { --motion-lanes-from: -14%; animation: motion-lanes-line calc(.85s + var(--i, 0) * .12s) cubic-bezier(0.25, 1, 0.5, 1) backwards paused; animation-delay: calc(var(--i, 0) * .06s); }
+[data-8b-live] [data-8b-motion~="lanes"] > .line:nth-child(even) { --motion-lanes-from: 14%; }
+[data-8b-live] [data-8b-motion~="lanes"].is-in, [data-8b-live] [data-8b-motion~="lanes"].is-in > .line { animation-play-state: running; }
+}

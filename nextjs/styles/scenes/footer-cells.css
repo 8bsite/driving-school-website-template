@@ -1,0 +1,15 @@
+/* scene:footer-cells: from the HTML version's <style data-8b-part="scene:footer-cells"> block */
+@layer template.scenes {
+@property --footer-px { syntax: '<number>'; inherits: false; initial-value: 1; }
+@property --footer-py { syntax: '<number>'; inherits: false; initial-value: 1; }
+@keyframes footer-cell-x { 0% { --footer-px: 0; } 100% { --footer-px: 1; } }
+@keyframes footer-cell-y { 0% { --footer-py: 0; } 100% { --footer-py: 1; } }
+[data-8b-live] #footer .footer__field { view-timeline: --footer-field block; view-timeline-inset: 0; }
+[data-8b-live] #footer .footer__cell {
+  translate:
+    calc(var(--footer-dx, 0) * var(--footer-w, 0px) * (1 - min(1, round(down, var(--footer-px) * (var(--footer-nx, 1) + 1), 1) / var(--footer-nx, 1))))
+    calc(var(--footer-dy, 0) * var(--footer-h, 0px) * (1 - min(1, round(down, var(--footer-py) * (var(--footer-ny, 1) + 1), 1) / var(--footer-ny, 1))));
+  animation-name: footer-cell-x, footer-cell-y; animation-timeline: --footer-field; animation-timing-function: linear; animation-fill-mode: both;
+  animation-range: cover calc((100% - 100vh) * var(--footer-x0, 0)) cover calc((100% - 100vh) * var(--footer-x1, 1)), cover calc((100% - 100vh) * var(--footer-y0, 0)) cover calc((100% - 100vh) * var(--footer-y1, 1));
+}
+}

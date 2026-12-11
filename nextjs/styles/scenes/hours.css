@@ -1,0 +1,7 @@
+/* scene:hours: from the HTML version's <style data-8b-part="scene:hours"> block */
+@layer template.scenes {
+@property --prices-fill { syntax: '<number>'; inherits: false; initial-value: 1; }
+@keyframes prices-cell-fill { 0% { --prices-fill: 0; } 100% { --prices-fill: 1; } }
+[data-8b-live] #prices .prices__cells { view-timeline: --prices-cells block; view-timeline-inset: 0; }
+[data-8b-live] #prices .prices__cell { background-color: rgb(from var(--color-2) calc(r * var(--prices-fill)) calc(g * var(--prices-fill)) calc(b * var(--prices-fill)) / var(--prices-fill)); animation-name: prices-cell-fill; animation-timeline: --prices-cells; animation-range: cover calc(12vh + 58vh * var(--prices-at, 0)) cover calc(12vh + 58vh * var(--prices-to, 1)); animation-timing-function: linear; animation-fill-mode: both; }
+}

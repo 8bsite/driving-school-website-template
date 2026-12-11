@@ -1,0 +1,29 @@
+/* section:areas: from the HTML version's <style data-8b-part="section:areas"> block */
+@layer template.sections {
+  #areas .areas__grid { display: grid; gap: var(--space-1); }
+  #areas .areas__card { background-color: var(--color-4); display: grid; align-content: space-between; gap: 2.5rem; }
+  #areas .areas__copy { display: grid; gap: 1rem; max-width: 30rem; }
+  #areas .areas__legend { list-style: none; display: grid; gap: .55rem; }
+  #areas .areas__legend li { display: flex; align-items: center; gap: .6rem; }
+  #areas .areas__legend li::before { content: ""; width: 1rem; height: 1rem; flex: none; background-color: var(--color-2); }
+  #areas .areas__legend .areas__key--north::before { background-color: var(--color-8); }
+  #areas .areas__legend .areas__key--east::before { background-color: var(--color-9); }
+  #areas .areas__legend .areas__key--south::before { background-color: var(--color-7); }
+  #areas .areas__board { overflow: hidden; border-radius: var(--radius-1); border: 1.5px solid var(--color-2); background-color: var(--color-2); }
+  #areas .areas__cells { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; }
+  #areas .areas__cell {
+    display: grid; align-content: space-between; gap: .3rem; min-height: 5.4rem; padding: .7rem .75rem;
+    background-color: var(--color-3); color: var(--color-2);
+  }
+  #areas .areas__cell--north { background-color: var(--color-8); }
+  #areas .areas__cell--east { background-color: var(--color-9); }
+  #areas .areas__cell--south { background-color: var(--color-7); }
+  #areas .areas__cell--centre { background-color: var(--color-2); color: var(--color-3); }
+  #areas .areas__note { display: flex; align-items: center; gap: .4rem; font-weight: 500; }
+  #areas .areas__note::before { content: ""; width: .7rem; height: .7rem; background-color: var(--color-3); }
+  #areas .areas__cell--north .areas__note::before { background-color: var(--color-8); }
+  #areas .areas__cell--east .areas__note::before { background-color: var(--color-9); }
+  #areas .areas__cell--south .areas__note::before { background-color: var(--color-7); }
+  @media (min-width: 760px) { #areas .areas__cells { grid-template-columns: repeat(4, 1fr); } #areas .areas__cell { min-height: 6.2rem; } }
+  @media (min-width: 1024px) { #areas .areas__grid { grid-template-columns: 1fr 1.5fr; } }
+}
