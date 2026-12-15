@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Nervous?` is 8, `Good.` is 5, `Let’s go.` is 9, `merge.` is 6.
 - The three big words in the nervous panels and the footer wordmark each have style="--len:N" equal to their character count; CSS sizes the type from it, so update N when you change the words.
 - Each price card's data value (10, 20, 30 hours) is what section-script:prices reads to draw the squares; change the number there as well as in the visible text.
@@ -58,8 +58,8 @@ All demo text, never to be invented:
 - On phones the four-section navigation is only in the menu sheet; the top bar shows the wordmark, the Book a lesson button and the menu button. On wide screens the side rail slides out of view while you scroll down and returns on a move up.
 - The nervous panels hold a sticky stage inside a 330svh track; on short landscape screens the panels' text has little room.
 - With reduced motion the photo reel does not move but stays clipped, so only the photos that fit the width show (one or two on a phone, three or four on a wide screen) and the rest cannot be scrolled to.
-- Without scroll-driven animation support (Firefox today) and with reduced motion on, the page shows its finished tiles: no load-in on the opening, the bento and tunnel at rest, every district coloured, the nervous panels as three stacked cards, the jargon struck through, the hour squares filled. Firefox still loops the photo reel; in both cases the bar still hides on scroll down and the hover wipes stay.
+- Without scroll-driven animation support (older browsers) and with reduced motion on, the page shows its finished tiles: no load-in on the opening, the bento and tunnel at rest, every district coloured, the nervous panels as three stacked cards, the jargon struck through, the hour squares filled. Firefox still loops the photo reel; in both cases the bar still hides on scroll down and the hover wipes stay.
 - The district board is laid out for 24 cells (four columns from 760 px, three below) and the packages for three cards in a row (data-8b-fixed); other counts leave gaps in the grid, while the colour spread and the hour squares still work.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and merge left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and merge left only in class names.
